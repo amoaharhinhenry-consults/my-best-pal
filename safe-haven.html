@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safe Haven | My Best Pal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <div class="header">
+    <div class="container">
+    <div class="navbar">
+        <div class="logo">
+            <img src="images/MBP.png" width="125px">
+        </div>
+        <nav>
+            <ul>
+                 <li><a href="index.html">Home</a></li>
+                 <li><a href="safe-haven.html">Safe Haven</a></li>
+                 <li><a href="resources.html">Resources</a></li>
+                 <li><a href="community.html">Community</a></li>
+                 <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+
+
+        <!--SAFE HAVEN-->
+        <main class="page-content">
+            <div class="row">
+                <div class="col-4">
+                   <h1>THIS IS YOUR SAFE HAVEN<br></h1>
+                   <p>Sharing your feelings is an essential part of maintaining good mental health. It helps to lighten the emotional load and allows you to receive support from those who care about you. In this article, we explore different ways to express your feelings, from talking to writing, and how it can lead to a healthier, happier you. Remember, it's okay to seek help when you need it, and sharing is the first step in that journey.</p>
+                </div>
+                
+                <!--work around-->
+                <div class="freedom">
+                    <div class="small-container">
+                        <h2 class="title">WE LISTEN, WE DON'T JUDGE!</h2>
+                        <div class="row">
+                            <div class="col-5">
+                                <img src="images/alone.jpg" width="">
+                                <h4>One user shared how the act of unburdening their fears led to an unexpected sense of relief and clarity. By expressing their worries in a safe space, they found the strength to face their challenges head-on.</h4>
+                            </div>
+                            <div class="col-5">
+                                <img src="images/chess.JPG" width="">
+                                <h4>By speaking up, you beat the odds of fear, loneliness, and stress. Each time you open up, your confidence grows. You learn that you are not alone and that help is always available. In the end, having the courage to share your problem is one of the strongest steps toward overcoming it.</h4>
+                            </div>
+                            <div class="col-5">
+                                <img src="images/anonymous.jpg" width="">
+                                <h4>Choosing to speak up, even without revealing your identity, is still a strong and brave step. It allows you to beat the odds of silence, fear, and loneliness. In the end, confidence is not about being seen; it is about being heard and finding the support you need to move forward.</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- CHAT BOX (SAFE HAVEN ONLY)-->
+<div class="chat-container">
+  <div class="chat-header">Talk to Your Best Pal 💬</div>
+
+  <div class="chat-messages" id="chatMessages"></div>
+
+  <div class="chat-input">
+    <input type="text" id="messageInput" placeholder="Type your message..." />
+    <button onclick="sendMessage()">Send</button>
+  </div>
+</div>
+        </main>
+          
+<script src="script.js"></script>
+
+<script>
+  function sendMessage() {
+    const input = document.getElementById("messageInput");
+    const chat = document.getElementById("chatMessages");
+    const userText = input.value.trim();
+
+    if (input.value.trim() === "") return;
+
+    const msg = document.createElement("div");
+    msg.className = "user-message";
+    msg.textContent = input.value;
+    msg.style.marginBottom = "20px";
+
+    chat.appendChild(msg);
+    chat.scrollTop = chat.scrollHeight;
+
+    input.value = "";
+
+    // Bot reply (delayed for realism)
+  setTimeout(() => {
+    const botMsg = document.createElement("div");
+    botMsg.className = "bot-message";
+    botMsg.textContent = getBotReply(userText);
+    chat.appendChild(botMsg);
+    chat.scrollTop = chat.scrollHeight;
+  }, 800);
+  }
+
+
+  // Bot responses
+function getBotReply(message) {
+  message = message.toLowerCase();
+
+  if (message.includes("sad") || message.includes("cry")) {
+    return "I’m really sorry you’re feeling this way 🤍 You’re not alone. I’m here with you.";
+  }
+
+  if (message.includes("lonely")) {
+    return "Feeling lonely can be really heavy. I’m glad you reached out. You matter.";
+  }
+
+  if (message.includes("scared") || message.includes("afraid")) {
+    return "It’s okay to be scared sometimes. You’re brave for speaking up 💙";
+  }
+
+  if (message.includes("happy")) {
+    return "That makes me smile 😊 Tell me more about what made you happy.";
+  }
+
+  if (message.includes("thank")) {
+    return "You don’t have to thank me. I’m always here for you 🤍";
+  }
+
+  return "I hear you. Take your time and tell me more — I’m listening.";
+}
+
+</script>
+
+<footer class="footer">
+    <div class="foot-container">
+        <p>&copy; 2026 My Best Pal. All rights reserved.</p>
+        <p>
+            <a href="mailto:amoaharhinhenry@gmail.com">
+                amoaharhinhenry@gmail.com
+            </a>
+        </p>
+        <p class="footer-note">
+            This platform provides a safe, anonymous space for emotional support.
+        </p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | My Best Pal</title>
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+    <div class="container">
+    <div class="navbar">
+        <div class="logo">
+            <img src="images/MBP.png" width="125px">
+        </div>
+        <nav>
+            <ul>
+                 <li><a href="index.html">Home</a></li>
+                 <li><a href="safe-haven.html">Safe Haven</a></li>
+                 <li><a href="resources.html">Resources</a></li>
+                 <li><a href="community.html">Community</a></li>
+                 <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+    <!--CONTACT-->
+        <main class="page-content">
+            <div class="small-container">
+
+    <h1 class="contact-title">Get in Touch</h1>
+    <p class="contact-subtitle">
+      We are here for you. You can reach out anonymously — your voice matters.
+    </p>
+
+    <div class="contact-grid">
+
+      <!-- Contact Form -->
+      <div class="contact-card">
+        <h3>Send Us a Message</h3>
+
+        <form class="contact-form">
+          <input 
+            type="text" 
+            placeholder="Anonymous name (optional)"
+          >
+
+          <textarea 
+            placeholder="Write your message here..."
+          ></textarea>
+
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="contact-card">
+        <h3>Reach Us Directly</h3>
+
+        <div class="contact-info">
+          <p>
+            <strong>Email</strong><br>
+            amoaharhinhenry@gmail.com
+          </p>
+
+          <p>
+            <strong>Hotline (Call)</strong><br>
+            050 894 1166
+          </p>
+
+          <p>
+            <strong>WhatsApp (Chat Only)</strong><br>
+            024 360 5376
+          </p>
+
+          <p class="contact-note">
+            You are not required to share your identity.
+            Conversations are handled with care and respect.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+        </section>
+
+        <script>
+            function showPage(pageID) {
+                //Hide all pages
+                const pages= document.querySelectorAll('.page');
+                pages.forEach(page => page.style.display ='none');
+
+                //Show selected page
+                document.getElementById(pageID).style.display ='block';
+            }
+        </script>
+
+        <footer class="footer">
+    <div class="foot-container">
+        <p>&copy; 2026 My Best Pal. All rights reserved.</p>
+        <p>
+            <a href="mailto:amoaharhinhenry@gmail.com">
+                amoaharhinhenry@gmail.com
+            </a>
+        </p>
+        <p class="footer-note">
+            This platform provides a safe, anonymous space for emotional support.
+        </p>
+    </div>
+  </footer>
+</body>
+</html>

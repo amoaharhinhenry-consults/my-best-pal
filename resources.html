@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resources | My Best Pal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+    <div class="container">
+    <div class="navbar">
+        <div class="logo">
+            <img src="images/MBP.png" width="125px">
+        </div>
+        <nav>
+            <ul>
+                 <li><a href="index.html">Home</a></li>
+                 <li><a href="safe-haven.html">Safe Haven</a></li>
+                 <li><a href="resources.html">Resources</a></li>
+                 <li><a href="community.html">Community</a></li>
+                 <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+<!--RESOURCES-->
+        <main class="page-active">
+            <div class="row">
+                <div class="col-6">
+                    <h1>WE OFFER 24/7 ASSISTANCE AND GUIDANCE</h1>
+                    <p>Anytime you call on us, we are always available and ready to listen and offer our support.</p>
+                </div>
+                
+                <!--resources-->
+            </div>
+            <div class="active">
+                <div class="small-container">
+                    <h2 class="title">YOU ARE NOT ALONE!</h2>
+                    <div class="row">
+                        <div class="col-7">
+                            <img src="images/alone101.jpg" width="">
+                            <h2>Do not feel left out, we are always here to listen and provide assistance. The only person to confide in when there's no one.</h2>
+                        </div>
+                        <div class="col-7">
+                            <img src="images/journey.jpg" width="">
+                            <h2>We are going to ride forever, just hit me up!!</h2>
+                        </div>
+                        <div class="col-7">
+                            <img src="images/together.JPG" width="">
+                            <h2>We are in this together. YOUR BEST PAL FOR LIFE.</h2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+                <h1 class="faq-title">Your Questions Answered</h1>
+    <p class="faq-subtitle">
+      Explore common inquiries to better understand our platform and mental health support.
+    </p>
+
+    <div class="faq">
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Is Your Best Pal a safe space?
+          <span class="arrow">⌄</span>
+        </button>
+        <div class="faq-answer">
+          <p>
+            Yes, Your Best Pal is designed to be a safe and supportive environment where kids can share their thoughts and feelings without fear of judgment. We prioritize confidentiality and open communication.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          What should I do if I feel overwhelmed?
+          <span class="arrow">⌄</span>
+        </button>
+        <div class="faq-answer">
+          <p>
+            Take a pause, breathe slowly, and talk to someone you trust. You can also use the Safe Haven chat to express how you feel — you don’t have to go through it alone.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          How can I help a friend in need?
+          <span class="arrow">⌄</span>
+        </button>
+        <div class="faq-answer">
+          <p>
+            Listen without judging, be patient, and encourage them to speak to a trusted adult or support service when needed.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+        </main>
+
+        <script>
+document.querySelectorAll(".faq-question").forEach(button => {
+  button.addEventListener("click", () => {
+    const item = button.parentElement;
+    item.classList.toggle("active");
+  });
+});
+</script>
+
+<footer class="footer">
+    <div class="foot-container">
+        <p>&copy; 2026 My Best Pal. All rights reserved.</p>
+        <p>
+            <a href="mailto:amoaharhinhenry@gmail.com">
+                amoaharhinhenry@gmail.com
+            </a>
+        </p>
+        <p class="footer-note">
+            This platform provides a safe, anonymous space for emotional support.
+        </p>
+    </div>
+  </footer>
+
+</body>
+</html>
